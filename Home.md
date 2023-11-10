@@ -95,6 +95,7 @@ Let's take a commemorative photo!
 |Name|ID|GitHub|
 |----|--|------|
 |Kim Dohun|201935014|kdhhuns2000|
-|Kim Dohun|201935014|kdhhuns2000|
-|Kim Dohun|201935014|kdhhuns2000|
-|Kim Dohun|201935014|kdhhuns2000|
+|Lee Seungmin|201935100|1109min|
+|Lee Eunseob|201935115|MinChoGreenT|
+|Min Jungwon|202031348|nograss03|
+|Kang Eojin|202135503|Ginieee|
