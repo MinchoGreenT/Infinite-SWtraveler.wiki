@@ -7,10 +7,10 @@ This game invites you to embark on a journey with Muhan, an adventurer exploring
 ---
 
 ### 02 Technologies Used
+- OrbitControls library for dynamic character control
 - Blender & SketchFab for 3D model
 ![image](https://github.com/MinchoGreenT/Infinite-SWtraveler/assets/52370750/f6ad9514-35f9-4d54-bf47-09249e117c25)
 ![image](https://github.com/MinchoGreenT/Infinite-SWtraveler/assets/52370750/e86babee-632d-4e00-9336-ac13b052a9fa)
-- OrbitControls library for dynamic character control
 
 
 ### 03 Chapters
@@ -24,7 +24,7 @@ Muhan arrived at Gachon University! But... missing the bus right in front... How
 ![image](https://github.com/MinchoGreenT/Infinite-SWtraveler/assets/52370750/bf0154bd-652f-4026-90b1-7151b0a20cc2)
 
 
-<h3>🏃‍♀️ Mini game </h3>
+> 🏃‍♀️ Mini game
 
 Let’s go to the AI building with Muhan!
 
@@ -42,7 +42,7 @@ Let’s go to the AI building with Muhan!
 Muhan finally arrived at the AI building. <br/>
 However... face a difficult class...
 
-<h3>📖 Mini game </h3>
+> 📖 Mini game
 
 Let’s take a quiz related to class!
 
@@ -61,7 +61,7 @@ Let’s take a quiz related to class!
 The difficult class time is over. <br/>
 A delicious lunch awaits Muhan!
 
-<h3>🍔 Mini game </h3>
+> 🍔 Mini game
 
 Let's make a delicious lunch!
 
@@ -79,7 +79,7 @@ Let's make a delicious lunch!
 On the way home from school. <br/>
 Muhan is fascinated by the beautiful scenery.
 
-<h3>📷 Mini game </h3>
+> 📷 Mini game
 
 Let's take a commemorative photo!
 
