@@ -10,7 +10,6 @@ This game invites you to embark on a journey with Muhan, an adventurer exploring
 - Blender & SketchFab for 3D model
 ![image](https://github.com/MinchoGreenT/Infinite-SWtraveler/assets/52370750/f6ad9514-35f9-4d54-bf47-09249e117c25)
 ![image](https://github.com/MinchoGreenT/Infinite-SWtraveler/assets/52370750/e86babee-632d-4e00-9336-ac13b052a9fa)
-~!
 - OrbitControls library for dynamic character control
 
 
