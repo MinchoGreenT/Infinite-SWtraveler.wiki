@@ -105,10 +105,10 @@ Let's take a commemorative photo!
 
 ### 04 Contributor
 
-|Name|ID|GitHub|
-|----|--|------|
-|Kim Dohun|201935014|kdhhuns2000|
+|Name|ID|GitHub|Email|
+|----|--|------|-----|
+|Kim Dohun|201935014|kdhhuns2000|kdhhuns2000@gmail.com|
 |Lee Seungmin|201935100|1109min|
 |Lee Eunseob|201935115|MinChoGreenT|
 |Min Jungwon|202031348|nograss03|
-|Kang Eojin|202135503|Ginieee|
+|Kang Eojin|202135503|Ginieee|kaj1226@naver.com|
