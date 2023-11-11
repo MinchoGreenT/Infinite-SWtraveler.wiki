@@ -42,6 +42,10 @@ Let’s go to the AI building with Muhan!
 Muhan finally arrived at the AI building. <br/>
 However... face a difficult class...
 
+
+<img width="818" alt="image" src="https://github.com/MinchoGreenT/Infinite-SWtraveler/assets/52370750/d5e62378-386f-4184-acc1-021d03a2342f">
+
+
 > 📖 Mini game
 
 Let’s take a quiz related to class!
@@ -61,6 +65,10 @@ Let’s take a quiz related to class!
 The difficult class time is over. <br/>
 A delicious lunch awaits Muhan!
 
+
+<img width="789" alt="image" src="https://github.com/MinchoGreenT/Infinite-SWtraveler/assets/52370750/c5116eb0-287c-4982-9ebb-f08a11c05ac1">
+
+
 > 🍔 Mini game
 
 Let's make a delicious lunch!
@@ -78,6 +86,10 @@ Let's make a delicious lunch!
 
 On the way home from school. <br/>
 Muhan is fascinated by the beautiful scenery.
+
+
+<img width="1049" alt="image" src="https://github.com/MinchoGreenT/Infinite-SWtraveler/assets/52370750/2fdd74da-c29f-4669-9507-71c4717fc64a">
+
 
 > 📷 Mini game
 
