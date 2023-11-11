@@ -88,7 +88,8 @@ On the way home from school. <br/>
 Muhan is fascinated by the beautiful scenery.
 
 
-<img width="1049" alt="image" src="https://github.com/MinchoGreenT/Infinite-SWtraveler/assets/52370750/2fdd74da-c29f-4669-9507-71c4717fc64a">
+![image](https://github.com/MinchoGreenT/Infinite-SWtraveler/assets/52370750/5a1e2f4c-cc94-49bd-adfc-f538bbb45ab9)
+
 
 
 > 📷 Mini game
